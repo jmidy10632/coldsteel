@@ -1,0 +1,40 @@
+# Local build and analysis output
+build/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+Thumbs.db
+*.log
+*.vcd
+*.fst
+*.jou
+*.wdb
+.Xil/
+# Keep real secrets outside the repository; patterns are only a backstop.
+.env
+.env.*
+*.pem
+*.key
+secrets/
+# Runtime custody/state: public fixture vectors remain explicit source inputs.
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.vault
+*.kdbx
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+id_rsa
+id_ed25519
+private-audit/
+runtime-state/

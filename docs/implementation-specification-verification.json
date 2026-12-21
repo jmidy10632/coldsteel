@@ -1,0 +1,111 @@
+{
+  "passed": true,
+  "scope": "Functional implementation-specification conformance",
+  "checked_at_utc": "2026-12-21T21:45:53.408308+00:00",
+  "runtime_version": "0.9.3.dev1",
+  "checks": [
+    {
+      "name": "Appendix parameter table matches source and specified fixture constants",
+      "passed": true,
+      "fields": 28
+    },
+    {
+      "name": "Operative-key and all fixed-round KMAC input/output widths",
+      "passed": true,
+      "rounds_checked": 64
+    },
+    {
+      "name": "MAC/CTR labels, explicit NUL and context length encoding match independent KMAC",
+      "passed": true
+    },
+    {
+      "name": "Doubling byte order and top-bit reduction cases",
+      "passed": true,
+      "cases": 4
+    },
+    {
+      "name": "Context/AAD/record guards and strict unsigned sector fields",
+      "passed": true
+    },
+    {
+      "name": "Published vectors and independent oracle/reference suite",
+      "passed": true,
+      "reference_groups": 10,
+      "complete_block_vectors": 3,
+      "selected_round_states": 12,
+      "includes_cmac_padding_and_siv_controls": true
+    },
+    {
+      "name": "Historical 512/4096 sector byte encodings and appendix AAD",
+      "passed": true,
+      "sector_vectors": 2
+    },
+    {
+      "name": "Historical deterministic file, empty header and length equation",
+      "passed": true,
+      "historical_plaintext_bytes": 4097,
+      "historical_encoded_bytes": 4201,
+      "empty_encoded_bytes": 72
+    }
+  ],
+  "public_fixtures_only": true,
+  "runtime_modified": false,
+  "cryptanalysis_performed": false,
+  "security_proof_claimed": false,
+  "source_bindings": [
+    {
+      "path": "reference/ufn-python/coldsteel_ufn/core.py",
+      "sha256": "6684bc72952a38dba68c4e1f1b1e222ba48c40cee7284fedffef76a942cecb2a"
+    },
+    {
+      "path": "reference/ufn-python/coldsteel_ufn/modes.py",
+      "sha256": "6328018e682e42029d5d40f143f3c4a54fdbfe35add4088c863fc5e3d704b40a"
+    },
+    {
+      "path": "reference/ufn-python/coldsteel_ufn/storage.py",
+      "sha256": "54613accdf2e66859f83e5e617af59fbbe4df79f98b3e8de4dd53764f96a0f4f"
+    },
+    {
+      "path": "reference/ufn-python/tests/independent.py",
+      "sha256": "2b504a20ecd3132fcbdbeb9d63d9e4ed0d21b4856094f3e8d1d4c31227ea9ff7"
+    },
+    {
+      "path": "reference/ufn-python/tests/run_tests.py",
+      "sha256": "ce6643939ce3cd2249a5cd07f9da5a7ae4b7bfb6194f8e327edca563f2b9175b"
+    },
+    {
+      "path": "reference/ufn-python/tests/vectors.json",
+      "sha256": "8873c1ebdc91f9b94cc91d95f0cded939799f88c20fb8e446bcd05d9d31fa3da"
+    },
+    {
+      "path": "reference/ufn-python/tests/storage-vectors-v0.2.json",
+      "sha256": "66d319f857ae29bbc37a8607747ca439d96b2ee3f1e3cb79a6e51a8fa8d3d39a"
+    },
+    {
+      "path": "docs/implementation-specification.md",
+      "sha256": "6b6cddd2edef70fe51d9e86782f26335b8576ff92dd01632413ab5ec1e387c05"
+    },
+    {
+      "path": "docs/verify_implementation_specification.py",
+      "sha256": "a695ba3f11acbeb2b4614eb1078136d97f48a612ca534fe430cf82982b40df97"
+    }
+  ],
+  "section_bindings": [
+    {
+      "sections": "2-3",
+      "source": "reference/ufn-python/coldsteel_ufn/core.py"
+    },
+    {
+      "sections": "4-6",
+      "source": "reference/ufn-python/coldsteel_ufn/modes.py"
+    },
+    {
+      "sections": "7-9",
+      "source": "reference/ufn-python/coldsteel_ufn/storage.py"
+    },
+    {
+      "sections": "10-11",
+      "source": "reference/ufn-python/tests/run_tests.py"
+    }
+  ]
+}

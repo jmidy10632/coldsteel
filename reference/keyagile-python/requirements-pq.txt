@@ -1,0 +1,5 @@
+pycryptodome==3.23.0
+cryptography==51.0.1
+pyOpenSSL==26.5.1
+cffi==2.1.1
+pycparser==3.12

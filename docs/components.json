@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "concept_version": "0.1.0-concept-rc1",
+  "release_name": "Solstice",
+  "runtime_version": "0.9.3.dev1",
+  "primitive_profile": "COLDSTEEL-UFN-128-256-48-80-R64-v1",
+  "original_material_license": "Apache-2.0",
+  "bundled_original_components": [
+    {
+      "path": "reference/ufn-python",
+      "role": "Block, authenticated records/files/sectors, CPU/OpenCL backends and transfer journal profiles"
+    },
+    {
+      "path": "reference/keyagile-python",
+      "role": "Context-bound key management, authenticated key establishment, credentials and durable state prototype"
+    },
+    {
+      "path": "obfuscation/python",
+      "role": "Opaque storage and padded TLS delivery adapters; optional external stock obfs4"
+    },
+    {
+      "path": "docs",
+      "role": "Architecture, implementation specification, quick starts, scope and validation summaries"
+    }
+  ],
+  "installed_dependencies": [
+    {
+      "name": "PyCryptodome",
+      "version": "3.23.0",
+      "distribution": "not bundled"
+    },
+    {
+      "name": "cryptography",
+      "version": "51.0.1",
+      "distribution": "not bundled"
+    },
+    {
+      "name": "pyOpenSSL",
+      "version": "26.5.1",
+      "distribution": "not bundled"
+    },
+    {
+      "name": "PyNaCl",
+      "version": "1.6.2",
+      "distribution": "not bundled"
+    },
+    {
+      "name": "cffi",
+      "version": "2.1.1",
+      "distribution": "not bundled"
+    },
+    {
+      "name": "pycparser",
+      "version": "3.12",
+      "distribution": "not bundled"
+    }
+  ],
+  "external_runtime_or_tools": [
+    "Python",
+    "OpenSSL via installed libraries",
+    "System OpenCL loader and vendor GPU runtime",
+    "C compiler for native build",
+    "Optional stock Lyrebird/obfs4 helper"
+  ],
+  "dependency_license_records": [
+    {
+      "component": "PyCryptodome",
+      "path": "licenses/dependencies/PyCryptodome/AUTHORS.rst",
+      "sha256": "ac94de284f1522aee4f3e7e301e68af190786b4c8388d1a60cba4a3a1bbe3465"
+    },
+    {
+      "component": "PyCryptodome",
+      "path": "licenses/dependencies/PyCryptodome/LICENSE.rst",
+      "sha256": "60b8958a9ef9b7ec512087b725555372175ed2b02b969f8725b8534fde48acdd"
+    },
+    {
+      "component": "cryptography",
+      "path": "licenses/dependencies/cryptography/licenses/LICENSE",
+      "sha256": "3e0c7c091a948b82533ba98fd7cbb40432d6f1a9acbf85f5922d2f99a93ae6bb"
+    },
+    {
+      "component": "cryptography",
+      "path": "licenses/dependencies/cryptography/licenses/LICENSE.APACHE",
+      "sha256": "aac73b3148f6d1d7111dbca32099f68d26c644c6813ae1e4f05f6579aa2663fe"
+    },
+    {
+      "component": "cryptography",
+      "path": "licenses/dependencies/cryptography/licenses/LICENSE.BSD",
+      "sha256": "602c4c7482de6479dd2e9793cda275e5e63d773dacd1eca689232ab7008fb4fb"
+    },
+    {
+      "component": "pyOpenSSL",
+      "path": "licenses/dependencies/pyOpenSSL/licenses/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "component": "PyNaCl",
+      "path": "licenses/dependencies/PyNaCl/licenses/LICENSE",
+      "sha256": "77af5bbded959114b6d7a5eea518b2be364e04f4f4a95f9e87d9870c27713d24"
+    },
+    {
+      "component": "PyNaCl",
+      "path": "licenses/dependencies/PyNaCl/licenses/licenses/LICENSE.libsodium.txt",
+      "sha256": "93e7cac854d71cdafc9d9e4e9f8fd28d87ae541b3dda224d7c8fe23d37875704"
+    },
+    {
+      "component": "cffi",
+      "path": "licenses/dependencies/cffi/licenses/LICENSE",
+      "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+    },
+    {
+      "component": "pycparser",
+      "path": "licenses/dependencies/pycparser/licenses/LICENSE",
+      "sha256": "0a9e78156ae8b96caf1b4f11ac2df424b83de29736f9e757630548a6272fdf90"
+    }
+  ],
+  "excluded": [
+    "Dedicated accelerator RTL and firmware",
+    "Board fabrication assets",
+    "Historical release archives",
+    "Optional validation runners",
+    "Raw private reports",
+    "Credentials and live state",
+    "Compiled libraries and tools"
+  ],
+  "inventory_scope": "Direct selected source components and pinned installed requirements; not a complete transitive binary SBOM"
+}

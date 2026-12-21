@@ -1,0 +1,556 @@
+{
+  "schema": "coldsteel-public-platform-validation-v2",
+  "runtime_version": "0.9.3.dev1",
+  "scope": "Selected functional configurations and separately scoped authenticated-API measurements",
+  "current_functional_coverage": [
+    {
+      "platform": "Apple",
+      "architecture": "ARM",
+      "gpu_vendor": "Apple",
+      "passed": true,
+      "functional_groups": {
+        "reference": 10,
+        "bounded": 4,
+        "native-parallel": 9,
+        "gpu-parallel": 7
+      },
+      "reports": [
+        {
+          "name": "bounded.json",
+          "sha256": "d490ad8b34b8659ee7c7dcad11fa3689f4591a401e8f098a7bb59c91c2260555"
+        },
+        {
+          "name": "gpu-parallel.json",
+          "sha256": "284b167a0f9e03fe59d3a121af3e59bd1eb9f7c727d05bdcc5e8ca79b36ec138"
+        },
+        {
+          "name": "native-parallel.json",
+          "sha256": "ce99e0ffa4605e6d344ed637c568f1233cb83f038a7c4b1287fc0703b9e36551"
+        },
+        {
+          "name": "reference.json",
+          "sha256": "49a76578eb35d3823c09f498aac0bc853ee2330a0eb785798afedd19e42960ed"
+        },
+        {
+          "name": "RUN.json",
+          "sha256": "5f87b6208c62db7b568e1008aae96c6b3ee913e2475955cf167d6fcac4e30cef"
+        }
+      ]
+    },
+    {
+      "platform": "Windows",
+      "architecture": "x86-64",
+      "gpu_vendor": "AMD",
+      "passed": true,
+      "functional_groups": {
+        "native-parallel": 9,
+        "gpu-parallel": 7
+      },
+      "reports": [
+        {
+          "name": "gpu-parallel.json",
+          "sha256": "e47b3f76ee8179c351c27640ec9400f28ce609decad767ed1fb516e1030a288e"
+        },
+        {
+          "name": "native-parallel.json",
+          "sha256": "7b009e71e47636dc63764e3cc0e925b2385784a93cc668346a8b11229e720842"
+        },
+        {
+          "name": "RUN.json",
+          "sha256": "da717d14e06c6dca123a8f7ebf217cacc97d16ddadf98dbe4f4998a8019273bc"
+        }
+      ]
+    },
+    {
+      "platform": "Linux",
+      "architecture": "x86-64",
+      "gpu_vendor": "Intel",
+      "passed": true,
+      "functional_groups": {
+        "native-parallel": 9,
+        "gpu-parallel": 7
+      },
+      "reports": [
+        {
+          "name": "gpu-parallel.json",
+          "sha256": "0304f4866f406ce8fede898566d45d5f1801ada16e597a7eec8fd0347fa2fdc9"
+        },
+        {
+          "name": "native-parallel.json",
+          "sha256": "80198ee3ac7b11ccd2e19b7fbd9ad4924f9473fcdffd95e80d5157e076b5a9d1"
+        },
+        {
+          "name": "RUN.json",
+          "sha256": "323094f5a1dfa14af77a50f66fe7875b09f2cd10df46808f9389130b90e508dc"
+        }
+      ]
+    },
+    {
+      "platform": "Windows",
+      "architecture": "x86-64",
+      "gpu_vendor": "NVIDIA",
+      "passed": true,
+      "functional_groups": {
+        "bounded": 4,
+        "native-parallel": 9,
+        "gpu-parallel": 7
+      },
+      "reports": [
+        {
+          "name": "bounded.json",
+          "sha256": "5d23f6888a5497c07ebbeb89a5864f61890d096e7c4d94555ab642b4d1669100"
+        },
+        {
+          "name": "gpu-parallel.json",
+          "sha256": "8bbe561f3cc6117643bfe4b2f74459ca40597365f22e3c59cdf6734f29559a42"
+        },
+        {
+          "name": "native-parallel.json",
+          "sha256": "079e2dedbd8b986527a60e8214c2a98cca54bfcfa22bb3d04a8fdad4dc5375b6"
+        },
+        {
+          "name": "RUN.json",
+          "sha256": "2d3a248e9d763a2e0850e6145e035dff4c9113f8b3112020441031771d9dd323"
+        }
+      ]
+    }
+  ],
+  "total_current_functional_groups": 82,
+  "current_Apple_measurements": {
+    "runtime_version": "0.9.3.dev1",
+    "platform": "Apple",
+    "architecture": "ARM",
+    "gpu_vendor": "Apple",
+    "gpu_interface": "OpenCL",
+    "candidate_source_sha256": "9fa485085d14c1f3e63f409c78db9b9386878cc240f8e57b216304fe8c09898a",
+    "settings": {
+      "samples": 3,
+      "file_mib": 16,
+      "sectors": 4096,
+      "workers": 2,
+      "max_in_flight": 4,
+      "gpu_chunk_blocks": 256,
+      "tuning_performed": false
+    },
+    "median_throughput": {
+      "16 MiB file": {
+        "native-parallel": {
+          "seal_samples_seconds": [
+            18.442574916999547,
+            18.267026292000082,
+            18.447206333000395
+          ],
+          "seal_MiB_s": 0.867557815110292,
+          "open_samples_seconds": [
+            18.442164500000217,
+            18.412746874999357,
+            18.262569624999742
+          ],
+          "open_MiB_s": 0.8689632301264424
+        },
+        "gpu": {
+          "seal_samples_seconds": [
+            27.964237083000626,
+            28.458970624999893,
+            28.325393582999823
+          ],
+          "seal_MiB_s": 0.5648641722529424,
+          "open_samples_seconds": [
+            28.374821082999915,
+            28.308823041999858,
+            28.54395441699944
+          ],
+          "open_MiB_s": 0.5638802074979783
+        },
+        "gpu-parallel": {
+          "seal_samples_seconds": [
+            16.04240879200006,
+            16.04143049999948,
+            16.089949375000288
+          ],
+          "seal_MiB_s": 0.9973564573406701,
+          "open_samples_seconds": [
+            15.950723040999947,
+            16.078541750000113,
+            16.076847834000546
+          ],
+          "open_MiB_s": 0.9952199688151541
+        }
+      },
+      "4096 x 512-byte sectors": {
+        "native-parallel": {
+          "seal_samples_seconds": [
+            3.7786113339998337,
+            3.745727084000464,
+            3.7373030829994605
+          ],
+          "seal_MiB_s": 0.5339417301764509,
+          "open_samples_seconds": [
+            3.7272818329993243,
+            3.6823690419996638,
+            3.675677958999586
+          ],
+          "open_MiB_s": 0.543128615624556
+        },
+        "gpu": {
+          "seal_samples_seconds": [
+            12.593842917000075,
+            12.585153749999336,
+            12.48607629199978
+          ],
+          "seal_MiB_s": 0.15891740694865214,
+          "open_samples_seconds": [
+            12.566864542000076,
+            12.648068667000189,
+            12.57611766700029
+          ],
+          "open_MiB_s": 0.15903159090567326
+        },
+        "gpu-parallel": {
+          "seal_samples_seconds": [
+            25.096475416999965,
+            25.188746083000296,
+            25.547150999999758
+          ],
+          "seal_MiB_s": 0.07940053837573859,
+          "open_samples_seconds": [
+            24.59345624999969,
+            24.474505875000432,
+            24.531075917000635
+          ],
+          "open_MiB_s": 0.08152924098261631
+        }
+      },
+      "4096 x 4096-byte sectors": {
+        "native-parallel": {
+          "seal_samples_seconds": [
+            19.903557000000546,
+            19.491533999999774,
+            19.900079000000005
+          ],
+          "seal_MiB_s": 0.8040169086765935,
+          "open_samples_seconds": [
+            19.475745708999966,
+            19.454532333000316,
+            19.729685125000287
+          ],
+          "open_MiB_s": 0.8215346533614996
+        },
+        "gpu": {
+          "seal_samples_seconds": [
+            28.871247666000272,
+            28.962394832999962,
+            29.208248124999955
+          ],
+          "seal_MiB_s": 0.5524405040487013,
+          "open_samples_seconds": [
+            29.091994958000214,
+            29.300097166999876,
+            29.026651459000277
+          ],
+          "open_MiB_s": 0.5499794710915845
+        },
+        "gpu-parallel": {
+          "seal_samples_seconds": [
+            20.131561207999766,
+            20.222323625000172,
+            20.31809020900073
+          ],
+          "seal_MiB_s": 0.7912048237730576,
+          "open_samples_seconds": [
+            20.212544083000466,
+            20.677270666999902,
+            20.214657208000062
+          ],
+          "open_MiB_s": 0.7915048885255354
+        }
+      }
+    },
+    "negative_authentication_checks": 9,
+    "all_checks_passed": true,
+    "no_cpu_fallback": true,
+    "queues_drained_and_sessions_closed": true,
+    "ac_power_start_and_end": true,
+    "temporary_sleep_request_released": true,
+    "journal_recovery_tested": false,
+    "physical_power_loss_tested": false,
+    "security_assurance": false,
+    "reports": [
+      {
+        "name": "execution-profiles.json",
+        "sha256": "d2474a9059d8d608c42170f5bcadaef6cbb9d96ebda57de88fe2efadab2703c7"
+      },
+      {
+        "name": "RUN.json",
+        "sha256": "c7cfdae8f9d96fbf4e09f26d775f6ad22fcd199c37347ab8ac61a653514b3278"
+      },
+      {
+        "name": "sustained-512.json",
+        "sha256": "9b8382575cd9bcf8259aaaa162385ecf0ea796620f3fbc2747438078a7269a79"
+      },
+      {
+        "name": "sustained-files-4k.json",
+        "sha256": "23ea5ca370aba455ce870409fcb94f4ca0fc7f817fa7c457af3f44ecc61a4b00"
+      }
+    ]
+  },
+  "historical_Windows_NVIDIA_measurements_and_recovery": {
+    "runtime_version": "0.9.2",
+    "scope": "Matched authenticated software APIs and owned process-crash restart",
+    "packages": {
+      "pycryptodome": "3.23.0",
+      "PyNaCl": "1.6.2",
+      "pyOpenSSL": "26.5.1",
+      "cryptography": "51.0.1",
+      "cffi": "2.1.1",
+      "pycparser": "3.12"
+    },
+    "settings": {
+      "samples": 3,
+      "file_mib": 16,
+      "sectors": 4096,
+      "workers": 2,
+      "max_in_flight": 4,
+      "chunk_blocks": 256,
+      "tuning_performed": false,
+      "backends": [
+        "native-parallel",
+        "gpu",
+        "gpu-parallel"
+      ]
+    },
+    "median_throughput": {
+      "16 MiB file": {
+        "native-parallel": {
+          "seal_MiB_s": 0.39815702668117364,
+          "open_MiB_s": 0.39659975202605424,
+          "seal_samples_seconds": [
+            42.39312919999793,
+            40.10208109999803,
+            40.185150400000566
+          ],
+          "open_samples_seconds": [
+            41.215946299998905,
+            40.342939999995,
+            40.219762799999444
+          ]
+        },
+        "gpu": {
+          "seal_MiB_s": 0.1990784799008754,
+          "open_MiB_s": 0.199772967262198,
+          "seal_samples_seconds": [
+            81.92668250000133,
+            80.24614660000225,
+            80.37031430000206
+          ],
+          "open_samples_seconds": [
+            80.77805019999505,
+            79.7348023999948,
+            80.0909163000033
+          ]
+        },
+        "gpu-parallel": {
+          "seal_MiB_s": 0.3988439448432067,
+          "open_MiB_s": 0.41290598987910154,
+          "seal_samples_seconds": [
+            43.10166020000179,
+            40.11594060000061,
+            37.89311080000334
+          ],
+          "open_samples_seconds": [
+            40.960771700003534,
+            38.749740599996585,
+            37.353375500002585
+          ]
+        }
+      },
+      "4096 x 512-byte sectors": {
+        "native-parallel": {
+          "seal_MiB_s": 0.18935473614956308,
+          "open_MiB_s": 0.19203914587399734,
+          "seal_samples_seconds": [
+            10.580440799996722,
+            10.562186300005123,
+            10.516445499997644
+          ],
+          "open_samples_seconds": [
+            9.456544100001338,
+            10.414543300001242,
+            10.432152199995471
+          ]
+        },
+        "gpu": {
+          "seal_MiB_s": 0.06592027251546052,
+          "open_MiB_s": 0.07075835536241346,
+          "seal_samples_seconds": [
+            30.33968040000036,
+            17.35415759999887,
+            30.74079509999865
+          ],
+          "open_samples_seconds": [
+            34.690688800001226,
+            17.427849100000458,
+            28.26521320000029
+          ]
+        },
+        "gpu-parallel": {
+          "seal_MiB_s": 0.1977327136574217,
+          "open_MiB_s": 0.1815979151033815,
+          "seal_samples_seconds": [
+            10.114664200002153,
+            11.29250580000371,
+            10.086412899996503
+          ],
+          "open_samples_seconds": [
+            11.013342300000659,
+            11.48424750000413,
+            9.98705859999609
+          ]
+        }
+      },
+      "4096 x 4096-byte sectors": {
+        "native-parallel": {
+          "seal_MiB_s": 0.3606119838696292,
+          "open_MiB_s": 0.3705909552001411,
+          "seal_samples_seconds": [
+            44.92233439999836,
+            44.369019099998695,
+            42.6757512999975
+          ],
+          "open_samples_seconds": [
+            43.17428629999631,
+            42.56382630000007,
+            44.05427670000063
+          ]
+        },
+        "gpu": {
+          "seal_MiB_s": 0.18577176145710778,
+          "open_MiB_s": 0.18535280633543622,
+          "seal_samples_seconds": [
+            86.72772969999642,
+            83.25836020000133,
+            86.12719110000035
+          ],
+          "open_samples_seconds": [
+            86.32186540000112,
+            86.52843120000034,
+            86.29754470000626
+          ]
+        },
+        "gpu-parallel": {
+          "seal_MiB_s": 0.5339409153797563,
+          "open_MiB_s": 0.5394298290089877,
+          "seal_samples_seconds": [
+            29.984942499999306,
+            29.95674610000424,
+            29.965862400000333
+          ],
+          "open_samples_seconds": [
+            29.66094780000276,
+            37.22634200000175,
+            29.36570270000084
+          ]
+        }
+      }
+    },
+    "journal_guard_groups": 8,
+    "physical_junction_result": "junction creation unavailable; native reparse refusal branch tested",
+    "crash_cases": 14,
+    "crash_backends": [
+      "native-parallel",
+      "gpu-parallel"
+    ],
+    "crash_points": [
+      "inner-write",
+      "obfs4-receive",
+      "outer-write",
+      "plaintext-write",
+      "post-publish",
+      "pre-publish",
+      "tls-receive"
+    ],
+    "all_cases_passed": true,
+    "live_attempts_and_unknown_files_preserved": true,
+    "authenticated_retry_with_other_key": true,
+    "staged_destination_preservation": true,
+    "no_cpu_fallback": true,
+    "ac_power_at_start_and_end": true,
+    "temporary_sleep_request_released": true,
+    "runtime_modified": false,
+    "physical_power_loss_tested": false,
+    "security_assurance": false,
+    "control_plane_and_dedicated_hardware_tested": false,
+    "source_lock_sha256": "06af0adb4d304560fe8ef967b473a61f35307e070b802637e1791aa008e22869",
+    "reports": [
+      {
+        "name": "execution-profiles.json",
+        "sha256": "29a21e7492e1597b882d7178cf96a419fa7a21e8d32249a48d9d8af15a91f123"
+      },
+      {
+        "name": "journal-guards.json",
+        "sha256": "eef2668a2304e4224b8767aa9a3372055e854fdc8329271f6a1055533ec31915"
+      },
+      {
+        "name": "process-crash-recovery.json",
+        "sha256": "97e30797a95287ebc41ba0cda494dbcc73a361c238868b3e7e9c0c7a8bf5b164"
+      },
+      {
+        "name": "RUN.json",
+        "sha256": "121a25a5ebca9eae5e794157c8747fd775ba8f2f35df7ec9e796a2e6ce61cd8f"
+      },
+      {
+        "name": "sustained-512.json",
+        "sha256": "b2041b9c28cee17fab6d36f09f749f9616a6b695de40b6e3a8fbfe09cf8414ae"
+      },
+      {
+        "name": "sustained-files-4k.json",
+        "sha256": "46e04adcb5b8530c057644c421a8ab2052a2c2f1223455976eb71f236e59084f"
+      }
+    ],
+    "vendor_coverage": {
+      "interface": "OpenCL",
+      "scope": "Selected tested configurations; generic platform labels are not universal qualification or a cross-platform performance ranking",
+      "earlier_records": [
+        {
+          "vendor": "AMD",
+          "kernel_sha256": "30c44649beab5250ce7586346a6d3775c052dd925888b93a2c9c422091fa6148",
+          "functional_groups": 7,
+          "passed": true,
+          "evidence_record": "software-acceleration-v0.14/verification/windows/gpu.json",
+          "evidence_sha256": "22283290d969df06c93fa0507958acacfe2931285a30940bb8a855b079935533",
+          "platform": "Windows"
+        },
+        {
+          "vendor": "Intel",
+          "kernel_sha256": "30c44649beab5250ce7586346a6d3775c052dd925888b93a2c9c422091fa6148",
+          "functional_groups": 7,
+          "passed": true,
+          "evidence_record": "software-acceleration-v0.14/verification/laptop/results/gpu-checks.json",
+          "evidence_sha256": "2ea0859e35ceeba388f03531cc29bfb742ab410938e56b8e6075dc84a8fa8669",
+          "platform": "Linux"
+        }
+      ],
+      "current_nvidia_bounded_functional_groups": 4,
+      "current_nvidia_kernel_sha256": "30c44649beab5250ce7586346a6d3775c052dd925888b93a2c9c422091fa6148"
+    },
+    "platform": {
+      "operating_system": "Windows",
+      "gpu_vendor": "NVIDIA",
+      "gpu_interface": "OpenCL"
+    },
+    "validation_supervisor_sha256": "8def1fe60affe50ab28143d142ec4bb56a9de27fc5b92fb60ef18fcfb1242615",
+    "publication_view": "Generic platform summary; detailed machine metadata remains in private engineering records",
+    "source_evidence_sha256": "550b399c0fb86dabc9567116f2ea8be5dffe6e9b504a13f96f29eec9e8263397"
+  },
+  "primitive_profile_unchanged": true,
+  "physical_power_loss_tested": false,
+  "production_approved": false,
+  "remaining_scope": {
+    "Apple_transfer_journal": "not implemented",
+    "Apple_control_plane_and_TLS_obfs4_delivery": "not validated in this port",
+    "Metal_backend": "not implemented",
+    "Windows_ARM": "untested",
+    "Linux_ARM": "untested"
+  },
+  "metadata_policy": "Generic public platform/vendor labels; exact machine and toolchain captures retained privately"
+}
